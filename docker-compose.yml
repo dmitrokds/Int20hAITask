@@ -1,0 +1,16 @@
+services:
+  dataset_generator:
+    build:
+        context: ./dataset_generator
+    volumes:
+      - ./dataset_generator/dataset:/app/dataset_generator/dataset
+      - ./dataset_generator/logs:/app/dataset_generator/logs
+    restart: "no"
+
+  data_analysis:
+    build:
+        context: ./data_analysis
+    volumes:
+      - ./data_analysis/responses:/app/data_analysis/responses
+    restart: "no"
+    command: ["python","main.py","-d","/app/data_analysis/dataset/full.jsonl"]
