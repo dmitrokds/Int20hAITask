@@ -1,0 +1,2 @@
+GEMINI_API_KEY="AIzaSyCw532GkjaD6O251Qx-EKMKyWC0aCGARVo"
+GEMINI_MODEL = "gemini-flash-lite-latest"
